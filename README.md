@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Tahsin Islam Rahim 👋
 
-<!--
-**tahsinislamrahim/tahsinislamrahim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE Student | Aspiring Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about web development and technology. I enjoy learning new skills and building creative projects.
+
+🚀 Skills
+
+- HTML
+- CSS
+- JavaScript (Learning)
+
+💻 My Projects
+
+- Personal Portfolio Website
+- Portfolio Card
+
+🎯 My Goals
+
+- Become a Professional Web Developer.
+- Learn new technologies.
+- Build creative websites.
+
+📍 Location
+
+Sylhet, Bangladesh
+
+Thank You for Visiting! 🚀
